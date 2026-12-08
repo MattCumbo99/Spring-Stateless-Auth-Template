@@ -18,6 +18,9 @@ Over **40** integration tests are included to ensure the project operates as int
 ## Completely Free
 Everything about this project is free to use under the [UNLICENSE](./LICENSE).
 
+## Documented
+API calls, database schemas, operations, all documented in [docs/](./docs).
+
 ## Included Guardrails
 
 - **Rate limiting & caching:** Protects auth endpoints from brute-force traffic and reduces repeated lookup overhead.
