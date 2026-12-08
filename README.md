@@ -12,7 +12,7 @@ domain boundaries, short-lived access tokens, and secure token rotation out of t
 
 </div>
 
-## Integration Tested
+## Automated Testing
 Over **40** integration tests are included to ensure the project operates as intended. 
 
 ## Completely Free
